@@ -1,10 +1,10 @@
 # Hi, I'm a Cybersecurity Practitioner in the Making 👋
 
-I'm a Computer Technology graduand at the Technical University of Kenya, building practical skills in cybersecurity with a strong interest in **Offensive Security, Vulnerability Assessment and Penetration Testing (VAPT)**.
+I'm a Computer Technology graduate at the Technical University of Kenya, building practical skills in cybersecurity with a strong interest in **Offensive Security, Vulnerability Assessment and Penetration Testing (VAPT)**.
 
 I learn best by doing: exploring how systems work, investigating their weaknesses, and understanding how they can be secured. Through industry attachment, technical training and hands-on labs, I've gained exposure to security assessments, network reconnaissance, security monitoring, phishing simulations and web application security.
 
-My longer-term interest is to grow into **Security Engineering**, building on my offensive security interests, defensive security knowledge and existing DevOps foundations.
+My longer-term interest is to grow into **Security Architect**, building on my offensive security interests, defensive security knowledge and existing DevOps foundations.
 
 ## 🔐 Interests
 
