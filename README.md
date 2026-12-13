@@ -66,9 +66,9 @@ My broader goal is to become a security engineer who can help assess, design, bu
 
 I'm always interested in learning from other security practitioners, sharing technical work and connecting with people passionate about cybersecurity.
 
-- **LinkedIn:** www.linkedin.com/in/davejohnnie
+- **LinkedIn:** www.linkedin.com/in/david-musumba
 
-- **Email:** davejohnny.j@gmail.com
+- **Email:** davidmusumba.d@gmail.com
 
 ---
 
